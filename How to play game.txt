@@ -1,0 +1,22 @@
+How to Play!
+
+1. You can play directly by the Link given below. as we had already uploaded the game on Itch.io
+
+https://azharchanna.itch.io/road-runner
+
+
+2. or you can play by the original files.
+
+Step 1 
+you should have python 3 installed in your pc 
+
+step 2 
+open the "final" folder given in the zip file
+click on directory and type cmd, open cmd
+in cmd type " python -m http.server 8000 --bind 127.0.0.1 "
+
+now the server is running 
+
+now open browser and type " 127.0.0.1:8000 "
+
+the game will open automatically
